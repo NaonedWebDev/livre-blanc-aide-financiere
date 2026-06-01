@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e5e7eb;
+    color: #111827;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .pdf-page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 18mm 16mm 16mm 16mm;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .page-footer {
+    position: absolute;
+    left: 16mm;
+    right: 16mm;
+    bottom: 9mm;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eef2f7;
+    padding-top: 3mm;
+    color: #64748b;
+    font-size: 10px;
+  }
+
+  .avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    padding: 0.45rem 1rem;
+    font-weight: 800;
+    font-size: 0.82rem;
+    line-height: 1;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    line-height: 1.1;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+  }
+
+  .h2-title {
+    font-size: 1.12rem;
+    line-height: 1.25;
+    font-weight: 900;
+    color: #111827;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html, body {
+    width: 210mm;
+    background: white;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .pdf-page {
+    margin: 0;
+    box-shadow: none !important;
+  }
+}

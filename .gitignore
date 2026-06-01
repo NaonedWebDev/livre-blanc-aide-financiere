@@ -1,0 +1,5 @@
+node_modules/
+dist/*.pdf
+dist/*.html
+dist/*.css
+.DS_Store

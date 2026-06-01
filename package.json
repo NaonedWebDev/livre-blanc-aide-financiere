@@ -1,0 +1,24 @@
+{
+  "name": "livre-blanc-tailwind-pdf-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Génération d'un livre blanc PDF A4 avec Node.js, TypeScript, Tailwind CSS et Puppeteer.",
+  "scripts": {
+    "css": "tailwindcss -i ./src/styles/input.css -o ./dist/tailwind.css --minify",
+    "html": "npm run css && tsx ./scripts/generate-html.ts",
+    "pdf": "tsx ./scripts/generate-pdf.ts",
+    "build": "npm run css && npm run pdf",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/typography": "^0.5.15",
+    "puppeteer": "^24.0.0",
+    "tailwindcss": "^3.4.17"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
