@@ -17,6 +17,25 @@ export type AidType =
 
 export type AidStatus = "Confirmé" | "À confirmer";
 
+export type Offer = "audit" | "deployer" | "transverse";
+
+// export type Offer = Audit | Deployer | Transverse;
+
+// export type Audit = {
+//   icon: "audit";
+//   color: "border-blue-500/50 border-2 bg-blue-500/10";
+// };
+
+// export type Deployer = {
+//   icon: "deployer";
+//   color: "border-green-500/50 border-2 bg-green-500/10";
+// };
+
+// export type Transverse = {
+//   icon: "transverse";
+//   color: "border-purple-500/50 border-2 bg-purple-500/10";
+// };
+
 export interface Meta {
   title: string;
   subtitle: string;
@@ -34,6 +53,8 @@ export interface Category {
 
 export interface TextBlock {
   heading: string;
+  icon?: string;
+  type?: Offer;
   text: string;
 }
 
@@ -45,6 +66,7 @@ export interface Callout {
 
 export interface IntroPage {
   title: string;
+  subtitle?: string;
   paragraphs?: string[];
   quote?: string;
   blocks?: TextBlock[];
@@ -80,5 +102,16 @@ export interface Fiche {
   expenses: string;
   coverage: string;
   process: string[];
+  advice: string;
+  offer?: Offer;
+}
+
+export interface Offre {
+  title: string;
+  icon: Offer;
+  color: string;
+  explain?: string;
+  description: string;
+  process: string;
   advice: string;
 }

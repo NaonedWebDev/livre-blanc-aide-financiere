@@ -5,11 +5,13 @@ import type {
   IntroPage,
   Meta,
   PathwayPage,
+  Offre,
 } from "./types.ts";
 
 export const meta: Meta = {
-  title: "Financer votre transformation digitale",
-  subtitle: "Le guide des aides mobilisables pour vos projets numériques",
+  title: "Avant de signer,<br /> vérifiez vos aides",
+  subtitle:
+    "Le guide 2026 pour identifier les dispositifs mobilisables avant de financer votre projet numérique.",
   territory:
     "Loire-Atlantique, Pays de la Loire et dispositifs nationaux - Mai 2026",
   footer: "Livre blanc - Aides à la digitalisation",
@@ -61,6 +63,60 @@ export const introPages: IntroPage[] = [
       color: "yellow",
     },
   },
+  {
+    title: "3. Préparer un projet finançable",
+    subtitle: "Pourquoi cadrer votre projet avant de demander une aide ?",
+    paragraphs: [
+      "Identifier une aide mobilisable est une première étape. Mais pour maximiser vos chances de l’obtenir, votre projet doit être clair, cohérent et suffisamment structuré avant le dépôt du dossier.",
+      "Dans la plupart des dispositifs, les financeurs attendent plus qu’une simple intention. Ils doivent comprendre ce que vous souhaitez mettre en place, pourquoi ce projet est nécessaire, quels bénéfices il va produire et comment les dépenses seront engagées. Un projet numérique mal cadré peut rendre le dossier fragile, même si l’entreprise est éligible.",
+      "Avant de solliciter une aide, il est donc essentiel de formaliser les bons éléments : le besoin métier, les objectifs, le périmètre fonctionnel, les priorités, le budget prévisionnel, les livrables attendus et le calendrier de réalisation.",
+      "Cette étape de cadrage permet aussi d’éviter une erreur fréquente : engager des dépenses trop tôt. Pour de nombreuses aides, les devis ne doivent pas être signés et les prestations ne doivent pas commencer avant le dépôt, voire la validation, du dossier.",
+    ],
+    quote: "Les 4 questions à clarifier avant de déposer un dossier",
+    blocks: [
+      {
+        heading: "1. Quel problème le projet doit-il résoudre ?",
+        text: "Le financeur doit comprendre le besoin réel derrière l’investissement numérique.",
+      },
+      {
+        heading: "2. Quelles fonctionnalités ou actions sont prioritaires ?",
+        text: "Un projet trop large ou mal priorisé peut paraître flou et difficile à financer.",
+      },
+      {
+        heading: "3. Quel budget faut-il prévoir ?",
+        text: "Le montant demandé doit être cohérent avec les devis, les livrables et les objectifs du projet.",
+      },
+      {
+        heading: "4. Quels résultats sont attendus ?",
+        text: "Gain de temps, automatisation, amélioration commerciale, sécurisation, innovation, productivité : les impacts doivent être explicites.",
+      },
+      {
+        heading: "Un bon dossier commence avant le développement",
+        text: "Un projet numérique finançable n’est pas seulement un projet intéressant. C’est un projet lisible, défendable et suffisamment préparé pour rassurer les partenaires, les financeurs et les prestataires. C’est précisément le rôle de l’étape d’audit et de cadrage : transformer une idée ou un besoin numérique en projet clair, réaliste et prêt à être présenté.",
+      },
+    ],
+  },
+  {
+    title: "4. Nos offres d’accompagnement",
+    paragraphs: [
+      "Vous avez une idée d’application, de plateforme ou de service numérique, mais vous ne savez pas encore quoi développer, par où commencer, ni comment présenter votre projet à des partenaires ou financeurs ?",
+      "Naoned Web accompagne les porteurs de projets numériques à transformer une idée en MVP clair, réaliste et défendable. Avant de coder, nous structurons ensemble le périmètre, les fonctionnalités essentielles, les priorités et les choix techniques.",
+    ],
+    blocks: [
+      {
+        heading: "Audit & Cadrage",
+        icon: "audit",
+        type: "audit",
+        text: "Structurer votre idée, valider la faisabilité, définir le cap.",
+      },
+      {
+        heading: "Exécution du MVP",
+        icon: "deployer",
+        type: "deployer",
+        text: "Donner vie à votre produit avec rigueur et efficacité.",
+      },
+    ],
+  },
 ];
 
 export const aidTypes: AidTypeRow[] = [
@@ -98,15 +154,17 @@ export const aidTypes: AidTypeRow[] = [
 
 export const pathwayPages: PathwayPage[] = [
   {
-    title: "3. Étape 1 - Clarifier votre stratégie",
+    title: "3. Audit & Cadrage",
     intro:
       "Avant d’investir dans un outil ou un développement, la priorité est de clarifier le besoin, les objectifs, le périmètre et l’ordre des actions. Cette étape sécurise le projet et augmente les chances de mobiliser les bons financements.",
     finances: [
-      "Audit de la situation actuelle",
-      "Cadrage du besoin et priorisation",
-      "Roadmap 3 à 6 mois",
-      "Diagnostics IA, cyber ou transformation numérique",
-      "Préparation des dossiers de financement",
+      "Analyse du projet et des objectifs",
+      "Définition du périmètre MVP",
+      "Priorisation des fonctionnalités",
+      "Recommandations techniques & fonctionnelles",
+      "Pré-cahier des charges exploitable",
+      "Roadmap, budget estimatif et prochaines étapes",
+      "Validation de la faisabilité technique et identification des points de complexité.",
     ],
     devices: [
       [
@@ -235,6 +293,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "DIVA n'est pas une aide financière directe mais un hub d'accompagnement. À utiliser avant un POC IA pour sécuriser le ROI.",
+    offer: "audit",
   },
   {
     title: "France Num - Activateurs",
@@ -268,6 +327,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Osez l'IA remplace utilement l'ancien libellé Pack IA dans ce fichier.",
+    offer: "deployer",
   },
   {
     title: "Pays de la Loire Conseil",
@@ -282,6 +342,7 @@ export const fiches: Fiche[] = [
     process: ["Dossier simplifié avant engagement de la prestation."],
     advice:
       "Excellent préalable à un investissement PDLIN : permet de cadrer le besoin avant d'engager.",
+    offer: "audit",
   },
   {
     title: "Crédit d'Impôt Innovation (CII)",
@@ -300,6 +361,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Taux abaissé à 20% depuis le 1er janvier 2025. Prorogé jusqu’au 31/12/2027.",
+    offer: "transverse",
   },
   {
     title: "Bpifrance - Diagnostic Cybersécurité",
@@ -319,6 +381,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "La phase de mise en œuvre est clôturée depuis le 26/11/2025. Le diagnostic reste utile.",
+    offer: "audit",
   },
   {
     title: "Bpifrance - Diagnostic IA (Diag Data IA)",
@@ -334,6 +397,7 @@ export const fiches: Fiche[] = [
     process: ["Consultant agréé, bon de commande sur diag.bpifrance.fr."],
     advice:
       "Taux de prise en charge abaissé à 25% depuis le 1er janvier 2026. À coupler avec DIVA.",
+    offer: "audit",
   },
   {
     title: "Bpifrance - Diagnostic Transformation Numérique",
@@ -352,6 +416,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Source officielle trop vague pour valider les conditions. À conserver uniquement après confirmation.",
+    offer: "audit",
   },
   {
     title: "Pays de la Loire Cyber Diagnostic",
@@ -366,6 +431,7 @@ export const fiches: Fiche[] = [
     process: ["Guichet régional simplifié."],
     advice:
       "Alternative régionale au Diag Cyber Bpifrance, à combiner avec PDLIN si achat de solutions derrière.",
+    offer: "audit",
   },
   {
     title: "FEDER - Transition Numérique",
@@ -383,6 +449,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Programme 2021-2027 en fin de cycle : les crédits peuvent s’épuiser.",
+    offer: "transverse",
   },
   {
     title: "Horizon Europe - Innovation Deep Tech",
@@ -400,6 +467,7 @@ export const fiches: Fiche[] = [
       "Échéances variables selon les appels.",
     ],
     advice: "Réservé aux projets très innovants avec potentiel européen.",
+    offer: "transverse",
   },
   {
     title: "Bpifrance - Prêt Boost Transformation Numérique",
@@ -419,6 +487,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Idéal en complément d’une subvention PDLIN. Le cofinancement bancaire est obligatoire.",
+    offer: "deployer",
   },
   {
     title: "Impulsion Proximité - ancien libellé à vérifier",
@@ -450,6 +519,7 @@ export const fiches: Fiche[] = [
     process: ["Aucune page Bpifrance active retrouvée correspondant à ce nom."],
     advice:
       "Ne pas s’appuyer sur ce dispositif sans confirmation directe auprès de Bpifrance.",
+    offer: "transverse",
   },
   {
     title: "AMI Industrie du Futur",
@@ -469,6 +539,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Aligner avec un plan MES/ERP. Ciblage PMI et outils de production.",
+    offer: "deployer",
   },
   {
     title: "Aides Culture - Transition Numérique",
@@ -525,6 +596,7 @@ export const fiches: Fiche[] = [
     ],
     advice:
       "Projets deep tech ou innovation disruptive privilégiés. Dépôt anticipé recommandé.",
+    offer: "transverse",
   },
   {
     title: "PDLIN - Pays de la Loire Investissement Numérique",
@@ -544,5 +616,44 @@ export const fiches: Fiche[] = [
       "Délai de réalisation : 24 mois.",
     ],
     advice: "Prioriser un ERP structurant ou une brique IA à ROI rapide.",
+    offer: "deployer",
+  },
+];
+
+export const offersPage: Offre[] = [
+  {
+    title: "Audit & Cadrage",
+    icon: "audit",
+    color: "border-blue-500/50 border-2 bg-blue-500/10",
+    description:
+      "Structurer votre idée, valider la faisabilité, définir le cap.",
+    explain:
+      "Avant d’investir dans un outil ou un développement, la priorité est de clarifier le besoin, les objectifs, le périmètre et l’ordre des actions. Cette étape sécurise le projet et augmente les chances de mobiliser les bons financements.",
+    process:
+      "Analyse votre projet, définition du périmètre du MVP et aide à vous projeter concrètement — même si vous n’avez pas encore le budget pour la suite.",
+    advice: "Idéal pour poser des bases solides avant d’investir.",
+  },
+  {
+    title: "Exécution du MVP",
+    icon: "deployer",
+    color: "border-green-500/50 border-2 bg-green-500/10",
+    description: "Donner vie à votre produit avec rigueur et efficacité.",
+    explain:
+      "Une fois la stratégie posée, vient la mise en œuvre : outils, process, automatisations, cybersécurité, IA ou formation des équipes. C’est souvent à cette étape que les montants mobilisables deviennent les plus significatifs.",
+    process:
+      "Je réalise votre MVP de bout en bout en m’appuyant sur un cahier des charges clair, idéalement issu de l’offre Audit & Cadrage.",
+    advice: "Transformez votre idée en produit concret.",
+  },
+  {
+    title: "Aides transverses - Parcours complet",
+    icon: "transverse",
+    color: "border-purple-500/50 border-2 bg-purple-500/10",
+    description:
+      "Développer votre produit en fonction de vos besoins et de vos contraintes.",
+    explain:
+      "Certains dispositifs peuvent intervenir à plusieurs moments du parcours. Ils concernent généralement les projets innovants, les programmes européens ou les leviers fiscaux qui couvrent à la fois la conception et la mise en œuvre",
+    process:
+      "Certains dispositifs peuvent intervenir à plusieurs moments du parcours. Ils concernent généralement les projets innovants, les programmes européens ou les leviers fiscaux qui couvrent à la fois la conception et la mise en œuvre.",
+    advice: "Transformez votre idée en produit concret.",
   },
 ];
