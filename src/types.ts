@@ -115,3 +115,9 @@ export interface Offre {
   process: string;
   advice: string;
 }
+
+export interface ClientPage {
+  title: string;
+  description: string;
+  paragraphs: string[];
+}

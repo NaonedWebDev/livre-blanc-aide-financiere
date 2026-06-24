@@ -6,6 +6,7 @@ import type {
   Meta,
   PathwayPage,
   Offre,
+  ClientPage,
 } from "./types.ts";
 
 export const meta: Meta = {
@@ -147,9 +148,8 @@ export const aidTypes: AidTypeRow[] = [
   },
   {
     type: "Accompagnement",
-    what: "Orientation, mise en réseau ou ingénierie de projet.",
-    impact:
-      "On vous aide à y voir plus clair : trouver les bonnes aides, les bons contacts, structurer votre projet avant d'investir.",
+    what: "Un expert vous oriente, vous connecte aux bons interlocuteurs et vous aide à structurer votre projet.",
+    impact: "Aide à structurer avant de dépenser.",
   },
   {
     type: "Europe",
@@ -315,7 +315,7 @@ export const fiches: Fiche[] = [
       "Portail gratuit : orientation vers aides, diagnostics, formations et experts référencés.",
     process: ["Inscription via activateurs régionaux sur francenum.gouv.fr."],
     advice:
-      "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 EUR était un dispositif de 2021, il n'est plus actif.",
+      "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 € était un dispositif de 2021, il n'est plus actif.",
   },
   {
     title: "Osez l’IA - Bpifrance",
@@ -380,7 +380,7 @@ export const fiches: Fiche[] = [
     expenses:
       "Audit sécurité, analyse de risque, plan de sécurisation priorisé.",
     coverage:
-      "Deux cas : 6 000 EUR HT après subvention 32% ou 4 400 EUR HT après subvention 50%.",
+      "Deux cas : 6 000 € HT après subvention 32% ou 4 400 € HT après subvention 50%.",
     process: [
       "Expert agréé Bpifrance.",
       "Si vous souhaitez accéder à d'autres aides après ce diagnostic, le rapport doit dater du 1er janvier 2024 ou plus récent.",
@@ -399,7 +399,7 @@ export const fiches: Fiche[] = [
     expenses:
       "Analyse cas d’usage, feuille de route IA, état des lieux données.",
     coverage:
-      "25% pris en charge sur 10 000 EUR HT, soit 7 500 EUR de reste à charge.",
+      "25% pris en charge sur 10 000 € HT, soit 7 500 € de reste à charge.",
     process: ["Consultant agréé, bon de commande sur diag.bpifrance.fr."],
     advice:
       "Taux de prise en charge abaissé à 25% depuis le 1er janvier 2026. À coupler avec DIVA.",
@@ -530,7 +530,7 @@ export const fiches: Fiche[] = [
     type: "Subvention",
     status: "Confirmé",
     eligibility:
-      "PME < 50 salariés, CA < 10 MEUR, plus de 2 ans, investissement minimum 5 k€ HT.",
+      "PME < 50 salariés, CA < 10 M€, plus de 2 ans, investissement minimum 5 k€ HT.",
     target: "PME",
     source:
       "paysdelaloire.fr/les-aides/pays-de-la-loire-investissement-numerique",
@@ -679,7 +679,7 @@ export const fichesByType: FicheGroup[] = [
           "Inscription via activateurs régionaux sur francenum.gouv.fr.",
         ],
         advice:
-          "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 EUR était un dispositif de 2021, il n'est plus actif.",
+          "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 € était un dispositif de 2021, il n'est plus actif.",
       },
       {
         title: "Osez l’IA - Bpifrance",
@@ -757,7 +757,7 @@ export const fichesByType: FicheGroup[] = [
         expenses:
           "Audit sécurité, analyse de risque, plan de sécurisation priorisé.",
         coverage:
-          "Deux cas : 6 000 EUR HT après subvention 32% ou 4 400 EUR HT après subvention 50%.",
+          "Deux cas : 6 000 € HT après subvention 32% ou 4 400 € HT après subvention 50%.",
         process: [
           "Expert agréé Bpifrance.",
           "Si vous souhaitez accéder à d'autres aides après ce diagnostic, le rapport doit dater du 1er janvier 2024 ou plus récent.",
@@ -776,7 +776,7 @@ export const fichesByType: FicheGroup[] = [
         expenses:
           "Analyse cas d’usage, feuille de route IA, état des lieux données.",
         coverage:
-          "25% pris en charge sur 10 000 EUR HT, soit 7 500 EUR de reste à charge.",
+          "25% pris en charge sur 10 000 € HT, soit 7 500 € de reste à charge.",
         process: ["Consultant agréé, bon de commande sur diag.bpifrance.fr."],
         advice:
           "Taux de prise en charge abaissé à 25% depuis le 1er janvier 2026. À coupler avec DIVA.",
@@ -935,7 +935,7 @@ export const fichesByType: FicheGroup[] = [
         type: "Subvention",
         status: "Confirmé",
         eligibility:
-          "PME < 50 salariés, CA < 10 MEUR, plus de 2 ans, investissement minimum 5 k€ HT.",
+          "PME < 50 salariés, CA < 10 M€, plus de 2 ans, investissement minimum 5 k€ HT.",
         target: "PME",
         source:
           "paysdelaloire.fr/les-aides/pays-de-la-loire-investissement-numerique",
@@ -1063,9 +1063,56 @@ export const offersPage: Offre[] = [
     description:
       "Développer votre produit en fonction de vos besoins et de vos contraintes.",
     explain:
-      "Certains dispositifs peuvent intervenir à plusieurs moments du parcours. Ils concernent généralement les projets innovants, les programmes européens ou les leviers fiscaux qui couvrent à la fois la conception et la mise en œuvre",
+      "Certains dispositifs peuvent intervenir à plusieurs moments du parcours. Ils concernent généralement les projets innovants, les programmes européens ou les leviers fiscaux qui couvrent à la fois la conception et la mise en œuvre.",
     process:
       "Certains dispositifs peuvent intervenir à plusieurs moments du parcours. Ils concernent généralement les projets innovants, les programmes européens ou les leviers fiscaux qui couvrent à la fois la conception et la mise en œuvre.",
     advice: "Transformez votre idée en produit concret.",
+  },
+];
+
+export const clientPage: ClientPage[] = [
+  {
+    title: "TPE ou PME qui veut structurer son numérique",
+    description:
+      "Situation : l’entreprise utilise plusieurs outils non connectés, manque de visibilité sur ses données et ne sait pas par où commencer.",
+    paragraphs: [
+      "Phase Clarifier : audit de situation, cartographie des outils, priorisation des chantiers,recherche d’aides.",
+      "Aides à regarder : Pays de la Loire Conseil, France Num.",
+      "Phase Déployer : choix et mise en place d’un CRM, ERP léger ou outil métier.",
+      "Aides à regarder : PDLIN et Prêt Boost Transformation Numérique.",
+    ],
+  },
+  {
+    title: "PME qui veut sécuriser son système d’information",
+    description:
+      "Situation : l’entreprise dépend fortement de ses outils numériques, mais n’a jamais réalisé d’audit cyber structuré.",
+    paragraphs: [
+      "Phase Clarifier : diagnostic cyber, cartographie des risques, plan de remédiation priorisé.",
+      "Aides à regarder : Diagnostic Cybersécurité Bpifrance ou Pays de la Loire Cyber Diagnostic.",
+      "Phase Déployer : MFA, sauvegardes, gestion des accès, sensibilisation, solutions de sécurité.",
+      "Aides à regarder : PDLIN et Prêt Boost Transformation Numérique.",
+    ],
+  },
+  {
+    title: "Entreprise qui veut intégrer l’IA",
+    description:
+      "Situation : le dirigeant voit le potentiel de l’IA, mais ne sait pas quels cas d’usage sont utiles, réalistes et sécurisés.",
+    paragraphs: [
+      "Phase Clarifier : identification des cas d’usage, audit des données, priorisation des gains métier.",
+      "Aides à regarder : Diag Data IA, DIVA, Pays de la Loire Conseil.",
+      "Phase Déployer : automatisation, assistant métier, reporting, intégration d’outils IA, formation.",
+      "Aides à regarder : Osez l’IA, PDLIN, Prêt Boost, FSE+ / OPCO.",
+    ],
+  },
+  {
+    title: "Startup qui veut financer un MVP",
+    description:
+      "Situation : une jeune entreprise veut valider un service numérique ou une solution technologique avant commercialisation.",
+    paragraphs: [
+      "Phase Clarifier : étude de marché, positionnement, roadmap, cadrage MVP, faisabilité.",
+      "Aides à regarder : Bourse French Tech, Bourse French Tech Émergence, Diag Axes d’Innovation, PL2I.",
+      "Phase Déployer : prototype, premiers tests, structuration produit, documentation technique.",
+      "Aides à regarder : CII, CIR, France 2030 selon niveau d’innovation.",
+    ],
   },
 ];
