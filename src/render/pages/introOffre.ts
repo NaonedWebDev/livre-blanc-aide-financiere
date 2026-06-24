@@ -13,6 +13,7 @@ import {
   borderTypeColor,
   standardHeader,
 } from "../utils.ts";
+import { regledor } from "./intro.ts";
 
 export function introOffre(data: IntroPage, pageNum: number): string {
   const paragraphs =
@@ -32,9 +33,13 @@ export function introOffre(data: IntroPage, pageNum: number): string {
            `;
       })
       .join("") ?? "";
-
-  return pageShell(
-    `${standardHeader(data.title)}<main class="mt-8">${paragraphs}${blocks} </main>`,
+  const p1 = pageShell(
+    `${standardHeader(data.title)}<main class="mt-8">${paragraphs}${regledor} </main>`,
     pageNum,
   );
+  const p2 = pageShell(
+    `${standardHeader(data.title)}<main class="mt-8">${blocks} </main>`,
+    pageNum++,
+  );
+  return p1 + p2;
 }

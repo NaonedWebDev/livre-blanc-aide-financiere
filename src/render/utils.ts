@@ -17,6 +17,16 @@ export const colorMap: Record<CategoryColor, string> = {
   blue: "border-brand-blue text-brand-blue",
 };
 
+export const nameColor: Record<string, string> = {
+  Accompagnement: "teal",
+  Diagnostic: "yellow",
+  Europe: "purple",
+  Prêt: "orange",
+  "Prêt / Garantie": "red",
+  Subvention: "blue",
+  "Crédit d'impôt": "teal",
+};
+
 export const typeColor: Record<string, string> = {
   Accompagnement: "border-brand-teal text-brand-teal bg-teal-50",
   Diagnostic: "border-brand-yellow text-yellow-600 bg-yellow-50",
@@ -62,6 +72,14 @@ export function escapeHtml(value: unknown = ""): string {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
+}
+
+export function escapeHtmlWithBreaks(value: unknown = ""): string {
+  return escapeHtml(value)
+    .replaceAll("&lt;br /&gt;", "<br>")
+    .replaceAll("&lt;br/&gt;", "<br>")
+    .replaceAll("&lt;br&gt;", "<br>")
+    .replaceAll("\n", "<br>");
 }
 
 export function pageFooter(pageNumber: number): string {

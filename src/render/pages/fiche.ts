@@ -1,3 +1,4 @@
+import { FicheGroup } from "../../data.ts";
 import type { Fiche } from "../../types.ts";
 import {
   escapeHtml,
@@ -8,6 +9,7 @@ import {
   roundedIcon,
   typeColor,
   roundedSmallIcon,
+  nameColor,
 } from "../utils.ts";
 
 export function fichePage(fiche: Fiche, pageNum: number): string {
@@ -33,12 +35,8 @@ export function fichePage(fiche: Fiche, pageNum: number): string {
       </div>
 
     </header>
-
-
-     
-
+  
     <main class="mt-8 gap-8 font-medium">
-
       <aside class="">
         <div class="flex  gap-4 mb-4">
 
@@ -109,6 +107,60 @@ export function fichePage(fiche: Fiche, pageNum: number): string {
 
     </main>
   `,
+    pageNum,
+  );
+}
+
+export function ficheTypePage(fiche: FicheGroup, pageNum: number): string {
+  const className =
+    typeColor[fiche.type] || "border-slate-300 text-slate-700 bg-slate-50";
+
+  const bgColor = nameColor[fiche.type];
+
+  return pageShell(
+    `
+    <section class="flex min-h-[70vh] items-center justify-center px-10">
+      <div class="w-full max-w-5xl">
+        <div class="relative rounded-[2rem] border-2 ${className} bg-${bgColor}-50/40 px-10 py-24 text-center">
+          <!-- Badge supérieur -->
+          <div
+            class="absolute left-1/2 top-0 flex -translate-x-1/2 -translate-y-1/2 items-center gap-3 rounded-xl border-2 ${className} bg-${bgColor}-50 px-6 py-3 "
+          >
+            <!-- Icône -->
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="h-7 w-7"
+              aria-hidden="true"
+            >
+              <path d="M7 11v-1a5 5 0 0 1 10 0v1" />
+              <path d="M5 20v-2a4 4 0 0 1 4-4h1" />
+              <path d="M19 20v-2a4 4 0 0 0-4-4h-1" />
+              <path d="M12 14v6" />
+              <path d="M9 17h6" />
+            </svg>
+
+            <span class="text-lg font-black  tracking-wide">
+              Type d’aide
+            </span>
+          </div>
+
+          <!-- Titre principal -->
+          <h1 class="text-4xl font-black leading-none uppercase tracking-tight text-slate-950 ">
+            ${escapeHtml(fiche.type)}
+          </h1>
+          <p class="mt-2 text-lg font-medium text-slate-700">${escapeHtml(fiche.what)}</p>
+        </div>
+
+        
+        </div>
+      </div>
+    </section>
+`,
     pageNum,
   );
 }

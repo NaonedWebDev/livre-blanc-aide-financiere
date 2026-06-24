@@ -11,9 +11,9 @@ import type {
 export const meta: Meta = {
   title: "Avant de signer,<br /> vérifiez vos aides",
   subtitle:
-    "Le guide 2026 pour identifier les dispositifs mobilisables avant de financer votre projet numérique.",
+    "Le guide 2026 pour identifier les dispositifs mobilisables, comprendre lesquels vous concernent et savoir à quel moment les activer.",
   territory:
-    "Loire-Atlantique, Pays de la Loire et dispositifs nationaux - Mai 2026",
+    "Loire-Atlantique, Pays de la Loire et dispositifs nationaux - Juin 2026",
   footer: "Livre blanc - Aides à la digitalisation",
   brand: "Naoned Web",
   brandLine:
@@ -46,7 +46,7 @@ export const introPages: IntroPage[] = [
     blocks: [
       {
         heading: "La digitalisation, un investissement à piloter",
-        text: "Un projet numérique réussi ne se limite pas au choix d'un outil. Il suppose de clarifier le besoin, de prioriser les chantiers, de sécuriser le budget et d'accompagner les équipes. La digitalisation devient alors un investissement structurant, capable d'améliorer l'efficacité, la visibilité commerciale, la qualité de service ou la capacité d'innovation.",
+        text: "Un projet numérique réussi ne se limite pas au choix d'un outil. Il suppose de clarifier le besoin, de prioriser les chantiers, de sécuriser le budget et d'accompagner les équipes. La digitalisation devient alors un investissement qui transforme durablement l'entreprise, capable d'améliorer l'efficacité, la visibilité commerciale, la qualité de service ou la capacité d'innovation.",
       },
       {
         heading: "Le problème : des aides nombreuses, mais dispersées",
@@ -54,7 +54,7 @@ export const introPages: IntroPage[] = [
       },
       {
         heading: "Ce que vous trouverez dans ce guide",
-        text: "Ce guide présente une lecture opérationnelle des aides : d'abord les types de financements, ensuite leur place dans un parcours en deux étapes - clarifier puis déployer - et enfin une fiche détaillée par aide. La règle à garder en tête est simple : dans la majorité des cas, le dossier doit être déposé avant tout engagement de dépense.",
+        text: "Ce guide vous aide à comprendre les principales familles d’aides, puis à les situer dans les deux grandes étapes d’un projet numérique : clarifier le besoin, puis déployer la solution. <br />Chaque aide fait ensuite l’objet d’une fiche pratique pour identifier rapidement les entreprises concernées, les dépenses éligibles, les montants possibles et les démarches à prévoir.<br />Point essentiel : dans la majorité des cas, vous devez déposer votre dossier avant de signer un devis ou d’engager une dépense.",
       },
     ],
     callout: {
@@ -99,6 +99,7 @@ export const introPages: IntroPage[] = [
   {
     title: "4. Nos offres d’accompagnement",
     paragraphs: [
+      "Pour mettre en pratique ce guide, voici comment nous pouvons vous accompagner.",
       "Vous avez une idée d’application, de plateforme ou de service numérique, mais vous ne savez pas encore quoi développer, par où commencer, ni comment présenter votre projet à des partenaires ou financeurs ?",
       "Naoned Web accompagne les porteurs de projets numériques à transformer une idée en MVP clair, réaliste et défendable. Avant de coder, nous structurons ensemble le périmètre, les fonctionnalités essentielles, les priorités et les choix techniques.",
     ],
@@ -123,32 +124,38 @@ export const aidTypes: AidTypeRow[] = [
   {
     type: "Subvention",
     what: "Aide versée sans remboursement, souvent après dépôt et validation.",
-    impact: "Réduit directement le coût réel.",
+    impact:
+      "De l'argent que l'on vous verse et que vous n'avez pas à rembourser, une fois votre dossier accepté.",
   },
   {
     type: "Diagnostic",
     what: "Prestation cadrée et partiellement prise en charge.",
-    impact: "Permet de démarrer avec un reste à charge maîtrisé.",
+    impact:
+      "Un expert analyse votre situation (cybersécurité, numérique, IA…) et vous remet un rapport. Une partie du coût est prise en charge par l'État ou la Région.",
   },
   {
     type: "Prêt",
     what: "Financement remboursable, parfois sans garantie personnelle.",
-    impact: "Soulage la trésorerie et complète une subvention.",
+    impact:
+      "Un emprunt pour financer votre projet, que vous remboursez ensuite. Parfois sans avoir à mettre vos biens personnels en garantie.",
   },
   {
     type: "Crédit d'impôt",
     what: "Réduction fiscale calculée sur certaines dépenses éligibles.",
-    impact: "Effet en N+1 lors de la déclaration.",
+    impact:
+      "Une partie de vos dépenses vous est remboursée via une réduction de vos impôts, l'année suivante.",
   },
   {
     type: "Accompagnement",
     what: "Orientation, mise en réseau ou ingénierie de projet.",
-    impact: "Aide à structurer avant de dépenser.",
+    impact:
+      "On vous aide à y voir plus clair : trouver les bonnes aides, les bons contacts, structurer votre projet avant d'investir.",
   },
   {
     type: "Europe",
     what: "Appels à projets à fort potentiel, souvent plus complexes.",
-    impact: "Montants élevés mais dossiers exigeants.",
+    impact:
+      "Des financements importants proposés par l'Union européenne, ouverts aux projets ambitieux — mais avec des dossiers plus lourds à préparer.",
   },
 ];
 
@@ -308,7 +315,7 @@ export const fiches: Fiche[] = [
       "Portail gratuit : orientation vers aides, diagnostics, formations et experts référencés.",
     process: ["Inscription via activateurs régionaux sur francenum.gouv.fr."],
     advice:
-      "Bon point d'entrée avant investissements plus lourds. Le chèque France Num de 500 EUR était un dispositif de 2021, il n'est plus actif.",
+      "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 EUR était un dispositif de 2021, il n'est plus actif.",
   },
   {
     title: "Osez l’IA - Bpifrance",
@@ -325,8 +332,7 @@ export const fiches: Fiche[] = [
       "Programme Bpifrance dédié.",
       "Inscription sur le catalogue Bpifrance.",
     ],
-    advice:
-      "Osez l'IA remplace utilement l'ancien libellé Pack IA dans ce fichier.",
+    advice: "Osez l'IA remplace utilement l'ancien libellé Pack IA.",
     offer: "deployer",
   },
   {
@@ -338,7 +344,7 @@ export const fiches: Fiche[] = [
     source: "paysdelaloire.fr/les-aides",
     expenses: "Conseil stratégique, audit, AMOA, cadrage projets.",
     coverage:
-      "30% du coût conseil, maximum 15 kEUR, à vérifier selon règlement en vigueur.",
+      "30% du coût conseil, maximum 15 k€, à vérifier selon règlement en vigueur.",
     process: ["Dossier simplifié avant engagement de la prestation."],
     advice:
       "Excellent préalable à un investissement PDLIN : permet de cadrer le besoin avant d'engager.",
@@ -354,7 +360,7 @@ export const fiches: Fiche[] = [
     expenses:
       "Salaires, sous-traitance agréée, amortissements R&D, frais de propriété intellectuelle.",
     coverage:
-      "20% des dépenses, maximum 400 kEUR/an, soit 80 kEUR de CII maximum depuis janvier 2025.",
+      "20% des dépenses, maximum 400 k€/an, soit 80 k€ de CII maximum depuis janvier 2025.",
     process: [
       "Déclaration fiscale annuelle avec formulaire 2069-A-SD.",
       "Rescrit possible pour sécuriser l’éligibilité.",
@@ -377,7 +383,7 @@ export const fiches: Fiche[] = [
       "Deux cas : 6 000 EUR HT après subvention 32% ou 4 400 EUR HT après subvention 50%.",
     process: [
       "Expert agréé Bpifrance.",
-      "Résultat postérieur au 1er janvier 2024 requis pour accéder à certaines aides futures.",
+      "Si vous souhaitez accéder à d'autres aides après ce diagnostic, le rapport doit dater du 1er janvier 2024 ou plus récent.",
     ],
     advice:
       "La phase de mise en œuvre est clôturée depuis le 26/11/2025. Le diagnostic reste utile.",
@@ -399,25 +405,24 @@ export const fiches: Fiche[] = [
       "Taux de prise en charge abaissé à 25% depuis le 1er janvier 2026. À coupler avec DIVA.",
     offer: "audit",
   },
-  {
-    title: "Bpifrance - Diagnostic Transformation Numérique",
-    type: "Diagnostic",
-    status: "À confirmer",
-    eligibility:
-      "PME/ETI souhaitant structurer leur stratégie digitale, conditions à vérifier.",
-    target: "ETI, PME",
-    source: "bpifrance.fr/nos-solutions/diagnostics",
-    expenses: "État des lieux, priorisation chantiers, plan d’action.",
-    coverage:
-      "Conditions annoncées 50% / max 16 kEUR non validées par une fiche officielle active.",
-    process: [
-      "Bon de commande, consultant référencé Bpifrance.",
-      "Vérifier la disponibilité actuelle du produit.",
-    ],
-    advice:
-      "Source officielle trop vague pour valider les conditions. À conserver uniquement après confirmation.",
-    offer: "audit",
-  },
+  // {
+  //   title: "Bpifrance - Diagnostic Transformation Numérique",
+  //   type: "Diagnostic",
+  //   status: "À confirmer",
+  //   eligibility:
+  //     "PME/ETI souhaitant structurer leur stratégie digitale, conditions à vérifier.",
+  //   target: "ETI, PME",
+  //   source: "bpifrance.fr/nos-solutions/diagnostics",
+  //   expenses: "État des lieux, priorisation chantiers, plan d’action.",
+  //   coverage:
+  //     "Conditions annoncées 50% / max 16 k€ non validées par une fiche officielle active.",
+  //   process: [
+  //     "Bon de commande, consultant référencé Bpifrance.",
+  //     "Vérifier la disponibilité actuelle du produit.",
+  //   ],
+  //   advice: "Source officielle trop vague pour valider les conditions.",
+  //   offer: "audit",
+  // },
   {
     title: "Pays de la Loire Cyber Diagnostic",
     type: "Diagnostic",
@@ -480,7 +485,7 @@ export const fiches: Fiche[] = [
       "flash.bpifrance.fr/financement/pret-boost-transformation-numerique",
     expenses:
       "Logiciels, prestations conseil, formation, cybersécurité, e-commerce, recrutement spécialisé.",
-    coverage: "5 kEUR à 75 kEUR, taux à partir de 3,93%, différé 9 à 12 mois.",
+    coverage: "5 k€ à 75 k€, taux à partir de 3,93%, différé 9 à 12 mois.",
     process: [
       "100% en ligne sur flash.bpifrance.fr.",
       "Réponse sous 48h, fonds débloqués en 7 jours.",
@@ -489,37 +494,56 @@ export const fiches: Fiche[] = [
       "Idéal en complément d’une subvention PDLIN. Le cofinancement bancaire est obligatoire.",
     offer: "deployer",
   },
+  // {
+  //   title: "Impulsion Proximité",
+  //   type: "Prêt",
+  //   status: "À confirmer",
+  //   eligibility: "PME régionales, conditions non confirmées.",
+  //   target: "PME, TPE",
+  //   source: "paysdelaloire.fr/les-aides",
+  //   expenses: "Matériel, logiciels, prestations numériques.",
+  //   coverage:
+  //     "Conditions historiques non confirmées, dispositif introuvable sous ce nom en 2026.",
+  //   process: [
+  //     "Aucun dispositif actif clairement identifié sous ce nom en 2026.",
+  //   ],
+  //   advice: "-",
+  // },
+  // {
+  //   title: "Garantie France 2030 Transformation",
+  //   type: "Prêt / Garantie",
+  //   status: "Confirmé",
+  //   eligibility:
+  //     "Conditions non vérifiables, aucune page officielle active retrouvée.",
+  //   target: "PME, TPE",
+  //   source: "bpifrance.fr",
+  //   expenses: "Investissements immatériels transformation, à vérifier.",
+  //   coverage:
+  //     "Dispositif non retrouvé sous ce nom sur les portails officiels Bpifrance en 2026.",
+  //   process: ["Aucune page Bpifrance active retrouvée correspondant à ce nom."],
+  //   advice:
+  //     "Ne pas s’appuyer sur ce dispositif sans confirmation directe auprès de Bpifrance.",
+  //   offer: "transverse",
+  // },
   {
-    title: "Impulsion Proximité - ancien libellé à vérifier",
-    type: "Prêt",
-    status: "À confirmer",
-    eligibility: "PME régionales, conditions non confirmées.",
-    target: "PME, TPE",
-    source: "paysdelaloire.fr/les-aides",
-    expenses: "Matériel, logiciels, prestations numériques.",
-    coverage:
-      "Conditions historiques non confirmées, dispositif introuvable sous ce nom en 2026.",
-    process: [
-      "Aucun dispositif actif clairement identifié sous ce nom en 2026.",
-    ],
-    advice:
-      "Avant publication, remplacer par le dispositif régional/local actuel ou retirer cette ligne.",
-  },
-  {
-    title: "Garantie France 2030 Transformation",
-    type: "Prêt / Garantie",
+    title: "PDLIN - Pays de la Loire Investissement Numérique",
+    type: "Subvention",
     status: "Confirmé",
     eligibility:
-      "Conditions non vérifiables, aucune page officielle active retrouvée.",
-    target: "PME, TPE",
-    source: "bpifrance.fr",
-    expenses: "Investissements immatériels transformation, à vérifier.",
-    coverage:
-      "Dispositif non retrouvé sous ce nom sur les portails officiels Bpifrance en 2026.",
-    process: ["Aucune page Bpifrance active retrouvée correspondant à ce nom."],
-    advice:
-      "Ne pas s’appuyer sur ce dispositif sans confirmation directe auprès de Bpifrance.",
-    offer: "transverse",
+      "PME < 50 salariés, CA < 10 MEUR, plus de 2 ans, investissement minimum 5 k€ HT.",
+    target: "PME",
+    source:
+      "paysdelaloire.fr/les-aides/pays-de-la-loire-investissement-numerique",
+    expenses:
+      "ERP/CRM, cybersécurité, solutions IA, logiciels métier, frais d’installation et abonnements sur 1 an max.",
+    coverage: "30% jusqu’à 15 k€, 40% si éco-conçu.",
+    process: [
+      "Dépôt en ligne avant engagement des dépenses.",
+      "Avance de 30% sur devis signé, solde sur factures acquittées.",
+      "Délai de réalisation : 24 mois.",
+    ],
+    advice: "Prioriser un ERP structurant ou une brique IA à ROI rapide.",
+    offer: "deployer",
   },
   {
     title: "AMI Industrie du Futur",
@@ -541,23 +565,23 @@ export const fiches: Fiche[] = [
       "Aligner avec un plan MES/ERP. Ciblage PMI et outils de production.",
     offer: "deployer",
   },
-  {
-    title: "Aides Culture - Transition Numérique",
-    type: "Subvention",
-    status: "À confirmer",
-    eligibility:
-      "Librairies, éditeurs, diffuseurs, structures culturelles, conditions à reconfirmer.",
-    target: "Culture, TPE",
-    source: "paysdelaloire.fr/les-aides",
-    expenses: "Site e-commerce, logiciels de gestion, matériel.",
-    coverage:
-      "Montants non vérifiés, 80% max / 20 kEUR non retrouvés sur portail officiel actuel.",
-    process: [
-      "Aucun dispositif actuel clairement identifié sous ce nom avec ces montants.",
-      "Vérifier auprès de la DRAC ou de la Région.",
-    ],
-    advice: "Ne pas s’y appuyer sans vérification directe auprès de la Région.",
-  },
+  // {
+  //   title: "Aides Culture - Transition Numérique",
+  //   type: "Subvention",
+  //   status: "À confirmer",
+  //   eligibility:
+  //     "Librairies, éditeurs, diffuseurs, structures culturelles, conditions à reconfirmer.",
+  //   target: "Culture, TPE",
+  //   source: "paysdelaloire.fr/les-aides",
+  //   expenses: "Site e-commerce, logiciels de gestion, matériel.",
+  //   coverage:
+  //     "Montants non vérifiés, 80% max / 20 k€ non retrouvés sur portail officiel actuel.",
+  //   process: [
+  //     "Aucun dispositif actuel clairement identifié sous ce nom avec ces montants.",
+  //     "Vérifier auprès de la DRAC ou de la Région.",
+  //   ],
+  //   advice: "Ne pas s’y appuyer sans vérification directe auprès de la Région.",
+  // },
   {
     title: "Fonds d'intervention intercommunal",
     type: "Subvention",
@@ -588,35 +612,423 @@ export const fiches: Fiche[] = [
     source: "pia.paysdelaloire.fr/projets-d-innovation/",
     expenses: "R&D, prototypage, industrialisation, prestations externes.",
     coverage:
-      "Faisabilité : subvention 100 kEUR à 200 kEUR ; Développement : avance récupérable 200 kEUR à 500 kEUR.",
+      "Faisabilité : subvention 100 k€ à 200 k€ ; Développement : avance récupérable 200 k€ à 500 k€.",
     process: [
       "Appel ouvert jusqu’au 30/09/2026 à 12h00.",
       "Instructions au fil de l’eau par Bpifrance.",
       "Aucune dépense antérieure au dépôt n’est éligible.",
     ],
     advice:
-      "Projets deep tech ou innovation disruptive privilégiés. Dépôt anticipé recommandé.",
+      "Projets deep tech (technologies de rupture à fort potentiel scientifique) ou innovation disruptive privilégiés. Dépôt anticipé recommandé.",
     offer: "transverse",
   },
+];
+
+export type FicheType =
+  | "Accompagnement"
+  | "Crédit d'impôt"
+  | "Diagnostic"
+  | "Europe"
+  | "Prêt"
+  | "Prêt / Garantie"
+  | "Subvention";
+
+export type FicheGroup = {
+  type: FicheType;
+  what: string;
+  fiches: Fiche[];
+};
+
+export const fichesByType: FicheGroup[] = [
   {
-    title: "PDLIN - Pays de la Loire Investissement Numérique",
-    type: "Subvention",
-    status: "Confirmé",
-    eligibility:
-      "PME < 50 salariés, CA < 10 MEUR, plus de 2 ans, investissement minimum 5 kEUR HT.",
-    target: "PME",
-    source:
-      "paysdelaloire.fr/les-aides/pays-de-la-loire-investissement-numerique",
-    expenses:
-      "ERP/CRM, cybersécurité, solutions IA, logiciels métier, frais d’installation et abonnements sur 1 an max.",
-    coverage: "30% jusqu’à 15 kEUR, 40% si éco-conçu.",
-    process: [
-      "Dépôt en ligne avant engagement des dépenses.",
-      "Avance de 30% sur devis signé, solde sur factures acquittées.",
-      "Délai de réalisation : 24 mois.",
+    type: "Accompagnement",
+    what: "Orientation, mise en réseau ou ingénierie de projet.",
+    fiches: [
+      {
+        title: "DIVA - Digital Innovation Value Accelerator (CCI)",
+        type: "Accompagnement",
+        status: "Confirmé",
+        eligibility:
+          "Entreprises régionales tous secteurs : TPE, PME, ETI, collectivités, associations.",
+        target: "ETI, PME",
+        source: "edih-diva.eu/collaborer-avec-diva/",
+        expenses:
+          "Diagnostic, ateliers, cadrage data/IA, mise en réseau, aide à l'identification de financements.",
+        coverage:
+          "Hub d'accompagnement : pas d'aide financière directe, orientation et ingénierie de projet.",
+        process: [
+          "Inscription CCI, parcours structuré.",
+          "Porté par le centre de ressources technologique Clarté.",
+        ],
+        advice:
+          "DIVA n'est pas une aide financière directe mais un hub d'accompagnement. À utiliser avant un POC IA pour sécuriser le ROI.",
+        offer: "audit",
+      },
+      {
+        title: "France Num - Activateurs",
+        type: "Accompagnement",
+        status: "Confirmé",
+        eligibility: "TPE/PME débutant leur transformation digitale.",
+        target: "PME, TPE",
+        source: "francenum.gouv.fr",
+        expenses:
+          "Orientation vers aides financières, formations, experts et diagnostics numériques.",
+        coverage:
+          "Portail gratuit : orientation vers aides, diagnostics, formations et experts référencés.",
+        process: [
+          "Inscription via activateurs régionaux sur francenum.gouv.fr.",
+        ],
+        advice:
+          "Bon point d'entrée avant investissements plus lourds. Pour information, le chèque France Num de 500 EUR était un dispositif de 2021, il n'est plus actif.",
+      },
+      {
+        title: "Osez l’IA - Bpifrance",
+        type: "Accompagnement",
+        status: "Confirmé",
+        eligibility: "PME/ETI pour premier projet IA.",
+        target: "ETI, PME",
+        source: "bpifrance.fr/catalogue-offres/osez-lia",
+        expenses:
+          "Accompagnement, formation, identification de solutions IA adaptées.",
+        coverage:
+          "Accompagnement pour intégrer des solutions IA, coût à préciser selon parcours.",
+        process: [
+          "Programme Bpifrance dédié.",
+          "Inscription sur le catalogue Bpifrance.",
+        ],
+        advice: "Osez l'IA remplace utilement l'ancien libellé Pack IA.",
+        offer: "deployer",
+      },
+      {
+        title: "Pays de la Loire Conseil",
+        type: "Accompagnement",
+        status: "Confirmé",
+        eligibility: "PME ligériennes pour prestations conseil ponctuelles.",
+        target: "PME",
+        source: "paysdelaloire.fr/les-aides",
+        expenses: "Conseil stratégique, audit, AMOA, cadrage projets.",
+        coverage:
+          "30% du coût conseil, maximum 15 k€, à vérifier selon règlement en vigueur.",
+        process: ["Dossier simplifié avant engagement de la prestation."],
+        advice:
+          "Excellent préalable à un investissement PDLIN : permet de cadrer le besoin avant d'engager.",
+        offer: "audit",
+      },
     ],
-    advice: "Prioriser un ERP structurant ou une brique IA à ROI rapide.",
-    offer: "deployer",
+  },
+  {
+    type: "Crédit d'impôt",
+    what: "Réduction fiscale calculée sur certaines dépenses éligibles.",
+    fiches: [
+      {
+        title: "Crédit d'Impôt Innovation (CII)",
+        type: "Crédit d'impôt",
+        status: "Confirmé",
+        eligibility: "PME au sens européen engagées dans l’innovation.",
+        target: "PME, Startup",
+        source: "entreprises.gouv.fr/credit-dimpot-innovation",
+        expenses:
+          "Salaires, sous-traitance agréée, amortissements R&D, frais de propriété intellectuelle.",
+        coverage:
+          "20% des dépenses, maximum 400 k€/an, soit 80 k€ de CII maximum depuis janvier 2025.",
+        process: [
+          "Déclaration fiscale annuelle avec formulaire 2069-A-SD.",
+          "Rescrit possible pour sécuriser l’éligibilité.",
+        ],
+        advice:
+          "Taux abaissé à 20% depuis le 1er janvier 2025. Prorogé jusqu’au 31/12/2027.",
+        offer: "transverse",
+      },
+    ],
+  },
+  {
+    type: "Diagnostic",
+    what: "Prestation cadrée et partiellement prise en charge.",
+
+    fiches: [
+      {
+        title: "Bpifrance - Diagnostic Cybersécurité",
+        type: "Diagnostic",
+        status: "Confirmé",
+        eligibility:
+          "PME et ETI de tous secteurs, priorité aéronautique et énergie.",
+        target: "ETI, PME, TPE",
+        source: "diag.bpifrance.fr/diag-cyber-securite",
+        expenses:
+          "Audit sécurité, analyse de risque, plan de sécurisation priorisé.",
+        coverage:
+          "Deux cas : 6 000 EUR HT après subvention 32% ou 4 400 EUR HT après subvention 50%.",
+        process: [
+          "Expert agréé Bpifrance.",
+          "Si vous souhaitez accéder à d'autres aides après ce diagnostic, le rapport doit dater du 1er janvier 2024 ou plus récent.",
+        ],
+        advice:
+          "La phase de mise en œuvre est clôturée depuis le 26/11/2025. Le diagnostic reste utile.",
+        offer: "audit",
+      },
+      {
+        title: "Bpifrance - Diagnostic IA (Diag Data IA)",
+        type: "Diagnostic",
+        status: "Confirmé",
+        eligibility: "PME/ETI souhaitant intégrer l’IA.",
+        target: "ETI, PME",
+        source: "diag.bpifrance.fr/diag-data-ia",
+        expenses:
+          "Analyse cas d’usage, feuille de route IA, état des lieux données.",
+        coverage:
+          "25% pris en charge sur 10 000 EUR HT, soit 7 500 EUR de reste à charge.",
+        process: ["Consultant agréé, bon de commande sur diag.bpifrance.fr."],
+        advice:
+          "Taux de prise en charge abaissé à 25% depuis le 1er janvier 2026. À coupler avec DIVA.",
+        offer: "audit",
+      },
+      // {
+      //   title: "Bpifrance - Diagnostic Transformation Numérique",
+      //   type: "Diagnostic",
+      //   status: "À confirmer",
+      //   eligibility:
+      //     "PME/ETI souhaitant structurer leur stratégie digitale, conditions à vérifier.",
+      //   target: "ETI, PME",
+      //   source: "bpifrance.fr/nos-solutions/diagnostics",
+      //   expenses: "État des lieux, priorisation chantiers, plan d’action.",
+      //   coverage:
+      //     "Conditions annoncées 50% / max 16 k€ non validées par une fiche officielle active.",
+      //   process: [
+      //     "Bon de commande, consultant référencé Bpifrance.",
+      //     "Vérifier la disponibilité actuelle du produit.",
+      //   ],
+      //   advice: "Source officielle trop vague pour valider les conditions. ",
+      //   offer: "audit",
+      // },
+      {
+        title: "Pays de la Loire Cyber Diagnostic",
+        type: "Diagnostic",
+        status: "Confirmé",
+        eligibility:
+          "TPE et PME ligériennes, créées depuis plus de 2 ans, hors certains secteurs exclus.",
+        target: "PME, TPE",
+        source: "paysdelaloire.fr/les-aides/pays-de-la-loire-cyber-diagnostic",
+        expenses: "Audit sécurité, recommandations priorisées.",
+        coverage: "Cofinancement régional/Europe, environ 51%.",
+        process: ["Guichet régional simplifié."],
+        advice:
+          "Alternative régionale au Diag Cyber Bpifrance, à combiner avec PDLIN si achat de solutions derrière.",
+        offer: "audit",
+      },
+    ],
+  },
+  {
+    type: "Europe",
+    what: "Appels à projets à fort potentiel, souvent plus complexes.",
+
+    fiches: [
+      {
+        title: "FEDER - Transition Numérique",
+        type: "Europe",
+        status: "À confirmer",
+        eligibility: "PME/ETI selon critères du programme régional 2021-2027.",
+        target: "ETI, PME",
+        source: "paysdelaloire.fr/les-missions-regionales/europe",
+        expenses: "Équipements, logiciels, formation, prestations externes.",
+        coverage:
+          "Variable selon appel et axe, taux à vérifier au moment du dépôt.",
+        process: [
+          "Appels à projets FEDER.",
+          "Vérifier le calendrier auprès de la Région Pays de la Loire.",
+        ],
+        advice:
+          "Programme 2021-2027 en fin de cycle : les crédits peuvent s’épuiser.",
+        offer: "transverse",
+      },
+      {
+        title: "Horizon Europe - Innovation Deep Tech",
+        type: "Europe",
+        status: "Confirmé",
+        eligibility:
+          "Projets innovants européens, partenariats requis : au moins 3 partenaires de 3 pays différents.",
+        target: "ETI, PME, Startup",
+        source: "eic.ec.europa.eu/eic-work-programme-2026",
+        expenses: "R&D avancée, technologies de rupture.",
+        coverage:
+          "100% pour Research & Innovation Action, 70% pour Innovation Action selon appel.",
+        process: [
+          "Appels compétitifs 2026-2027, accompagnement obligatoire.",
+          "Échéances variables selon les appels.",
+        ],
+        advice: "Réservé aux projets très innovants avec potentiel européen.",
+        offer: "transverse",
+      },
+    ],
+  },
+  {
+    type: "Prêt",
+    what: "Financement remboursable, parfois sans garantie personnelle.",
+
+    fiches: [
+      {
+        title: "Bpifrance - Prêt Boost Transformation Numérique",
+        type: "Prêt",
+        status: "Confirmé",
+        eligibility:
+          "TPE/PME <= 49 salariés, plus de 3 ans, sans garantie personnelle ni caution.",
+        target: "PME, TPE",
+        source:
+          "flash.bpifrance.fr/financement/pret-boost-transformation-numerique",
+        expenses:
+          "Logiciels, prestations conseil, formation, cybersécurité, e-commerce, recrutement spécialisé.",
+        coverage: "5 k€ à 75 k€, taux à partir de 3,93%, différé 9 à 12 mois.",
+        process: [
+          "100% en ligne sur flash.bpifrance.fr.",
+          "Réponse sous 48h, fonds débloqués en 7 jours.",
+        ],
+        advice:
+          "Idéal en complément d’une subvention PDLIN. Le cofinancement bancaire est obligatoire.",
+        offer: "deployer",
+      },
+      // {
+      //   title: "Impulsion Proximité",
+      //   type: "Prêt",
+      //   status: "À confirmer",
+      //   eligibility: "PME régionales, conditions non confirmées.",
+      //   target: "PME, TPE",
+      //   source: "paysdelaloire.fr/les-aides",
+      //   expenses: "Matériel, logiciels, prestations numériques.",
+      //   coverage:
+      //     "Conditions historiques non confirmées, dispositif introuvable sous ce nom en 2026.",
+      //   process: [
+      //     "Aucun dispositif actif clairement identifié sous ce nom en 2026.",
+      //   ],
+      //   advice: "-",
+      // },
+    ],
+  },
+  // {
+  //   type: "Prêt / Garantie",
+  //   fiches: [
+  //     {
+  //       title: "Garantie France 2030 Transformation",
+  //       type: "Prêt / Garantie",
+  //       status: "Confirmé",
+  //       eligibility:
+  //         "Conditions non vérifiables, aucune page officielle active retrouvée.",
+  //       target: "PME, TPE",
+  //       source: "bpifrance.fr",
+  //       expenses: "Investissements immatériels transformation, à vérifier.",
+  //       coverage:
+  //         "Dispositif non retrouvé sous ce nom sur les portails officiels Bpifrance en 2026.",
+  //       process: [
+  //         "Aucune page Bpifrance active retrouvée correspondant à ce nom.",
+  //       ],
+  //       advice:
+  //         "Ne pas s’appuyer sur ce dispositif sans confirmation directe auprès de Bpifrance.",
+  //       offer: "transverse",
+  //     },
+  //   ],
+  // },
+  {
+    type: "Subvention",
+    what: "Aide versée sans remboursement, souvent après dépôt et validation.",
+
+    fiches: [
+      {
+        title: "PDLIN - Pays de la Loire Investissement Numérique",
+        type: "Subvention",
+        status: "Confirmé",
+        eligibility:
+          "PME < 50 salariés, CA < 10 MEUR, plus de 2 ans, investissement minimum 5 k€ HT.",
+        target: "PME",
+        source:
+          "paysdelaloire.fr/les-aides/pays-de-la-loire-investissement-numerique",
+        expenses:
+          "ERP/CRM, cybersécurité, solutions IA, logiciels métier, frais d’installation et abonnements sur 1 an max.",
+        coverage: "30% jusqu’à 15 k€, 40% si éco-conçu.",
+        process: [
+          "Dépôt en ligne avant engagement des dépenses.",
+          "Avance de 30% sur devis signé, solde sur factures acquittées.",
+          "Délai de réalisation : 24 mois.",
+        ],
+        advice: "Prioriser un ERP structurant ou une brique IA à ROI rapide.",
+        offer: "deployer",
+      },
+      {
+        title: "AMI Industrie du Futur",
+        type: "Subvention",
+        status: "Confirmé",
+        eligibility:
+          "PME/ETI industrielles régionales hors industries agroalimentaires.",
+        target: "ETI, Industrie, PME",
+        source: "paysdelaloire.fr/les-aides/ami-industrie-du-futur",
+        expenses:
+          "MES, robotique, IoT, IA industrielle, études préalables, intégration.",
+        coverage:
+          "Subvention phase diagnostic/faisabilité + prêts phases intégration et déploiement.",
+        process: [
+          "AMI régional selon calendrier dédié.",
+          "Vérifier le prochain appel auprès de la Région.",
+        ],
+        advice:
+          "Aligner avec un plan MES/ERP. Ciblage PMI et outils de production.",
+        offer: "deployer",
+      },
+      // {
+      //   title: "Aides Culture - Transition Numérique",
+      //   type: "Subvention",
+      //   status: "À confirmer",
+      //   eligibility:
+      //     "Librairies, éditeurs, diffuseurs, structures culturelles, conditions à reconfirmer.",
+      //   target: "Culture, TPE",
+      //   source: "paysdelaloire.fr/les-aides",
+      //   expenses: "Site e-commerce, logiciels de gestion, matériel.",
+      //   coverage:
+      //     "Montants non vérifiés, 80% max / 20 k€ non retrouvés sur portail officiel actuel.",
+      //   process: [
+      //     "Aucun dispositif actuel clairement identifié sous ce nom avec ces montants.",
+      //     "Vérifier auprès de la DRAC ou de la Région.",
+      //   ],
+      //   advice:
+      //     "Ne pas s’y appuyer sans vérification directe auprès de la Région.",
+      // },
+      {
+        title: "Fonds d'intervention intercommunal",
+        type: "Subvention",
+        status: "À confirmer",
+        eligibility:
+          "Entreprises commerciales et artisanales selon territoire et EPCI concerné.",
+        target: "Commerce, TPE",
+        source: "les-aides.fr",
+        expenses:
+          "Sites internet, acquisition matériel numérique, solutions digitales.",
+        coverage:
+          "Variable selon intercommunalité, à vérifier auprès de l’EPCI ou de la commune.",
+        process: [
+          "Dépôt auprès de l’intercommunalité concernée.",
+          "Pas de guichet régional unique.",
+          "Vérifier le règlement local avant toute diffusion.",
+        ],
+        advice:
+          "Ce n’est pas un dispositif unique mais un ensemble d’aides locales variables.",
+      },
+      {
+        title: "France 2030 - Projets d'Innovation (Pays de la Loire)",
+        type: "Subvention",
+        status: "Confirmé",
+        eligibility:
+          "PME/ETI régionales, fonds propres >= aide demandée, à jour obligations fiscales et sociales.",
+        target: "ETI, PME, Startup",
+        source: "pia.paysdelaloire.fr/projets-d-innovation/",
+        expenses: "R&D, prototypage, industrialisation, prestations externes.",
+        coverage:
+          "Faisabilité : subvention 100 k€ à 200 k€ ; Développement : avance récupérable 200 k€ à 500 k€.",
+        process: [
+          "Appel ouvert jusqu’au 30/09/2026 à 12h00.",
+          "Instructions au fil de l’eau par Bpifrance.",
+          "Aucune dépense antérieure au dépôt n’est éligible.",
+        ],
+        advice:
+          "Projets deep tech (technologies de rupture à fort potentiel scientifique) ou innovation disruptive privilégiés. Dépôt anticipé recommandé.",
+        offer: "transverse",
+      },
+    ],
   },
 ];
 
