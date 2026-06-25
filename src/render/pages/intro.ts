@@ -11,8 +11,8 @@ import {
 } from "../utils.ts";
 
 export const regledor = `
-      <div class="mx-auto rounded-3xl border-2 border-yellow-400 bg-yellow-50/70 p-4 mt-4">
-        <div class="flex items-center gap-4">
+      <div class="mx-auto rounded-3xl border-2 border-yellow-400 bg-yellow-50/70 p-4 mt-5">
+        <div class="flex items-center gap-5">
           <!-- Avatar -->
           <div class="flex justify-center md:justify-start">
             <img
@@ -85,10 +85,20 @@ export function introPage(data: IntroPage, pageNum: number): string {
       )
       .join("") ?? "";
 
+  const strQuote = data.quote
+    ? `<p class="mt-2 max-w-2xl text-base leading-relaxed text-slate-900 font-bold">
+              ${escapeHtmlWithBreaks(data.quote)}
+            </p>`
+    : "";
+
+  const strSubQuote = data.subQuote
+    ? `<p class="mt-2 max-w-2xl text-base leading-relaxed text-slate-900">${escapeHtmlWithBreaks(data.subQuote)}</p>`
+    : "";
+
   const quote = data.quote
     ? `
-      <div class="mx-auto rounded-3xl border-2 border-slate-300 bg-slate-50  p-4 mt-4">
-        <div class="flex items-center gap-4">
+      <div class="mx-auto rounded-3xl border-2 border-slate-300 bg-slate-50  p-5 mt-6">
+        <div class="flex items-center gap-6">
           <!-- Avatar -->
           <div class="flex justify-center md:justify-start">
             <img
@@ -100,11 +110,9 @@ export function introPage(data: IntroPage, pageNum: number): string {
 
           <!-- Contenu -->
           <div>
-            
+            ${strQuote}
+            ${strSubQuote}
 
-            <p class="mt-2 max-w-2xl text-base leading-relaxed text-slate-900 font-bold">
-              ${escapeHtml(data.quote)}
-            </p>
           </div>
         </div>
       </div>

@@ -69,6 +69,7 @@ export interface IntroPage {
   subtitle?: string;
   paragraphs?: string[];
   quote?: string;
+  subQuote?: string;
   blocks?: TextBlock[];
   callout?: Callout;
 }

@@ -2,7 +2,7 @@ import { categories, meta } from "../../data.ts";
 import type { CategoryColor } from "../../types.ts";
 import { colorMap, escapeHtml, logo, pageShell } from "../utils.ts";
 
-export function coverPage(): string {
+export function coverPage(pageNum: number): string {
   const left = categories.slice(0, 4);
   const right = categories.slice(4);
   const row = (cat: {
@@ -18,7 +18,7 @@ export function coverPage(): string {
     <div class="rounded-3xl bg-slate-50 p-8 mt-4">
       <div class="flex items-start justify-between gap-6">
         <div>
-          <h1 class="mt-3 text-[40px] leading-[0.98] font-black tracking-tight text-navy">Vous avez un projet numérique, mais vous ne savez pas quelles aides activer ?</h1>
+          <h1 class="mt-3 text-[40px] leading-[0.98] font-black tracking-tight text-navy">Quelles aides pour financer mon application numérique ?</h1>
           <p class="mt-4 text-[20px] font-medium text-slate-500">${escapeHtml(meta.subtitle)}</p>
           <p class="mt-2 text-sm font-semibold text-slate-400">${escapeHtml(meta.territory)}</p>
         </div>
@@ -26,7 +26,7 @@ export function coverPage(): string {
     </div>
 
     <div class="mt-9 rounded-3xl border border-slate-300 p-6 text-[17px] leading-snug text-slate-800">
-     En 15 minutes, faites le point sur les aides les plus probables selon votre projet, votre maturité et votre étape d’avancement.
+     15 minutes pour comprendre les grandes familles d'aides, identifier les dispositifs mobilisables et préparer votre parcours de financement avant d'engager vos dépenses.
     </div>
 
       <div
@@ -44,13 +44,11 @@ export function coverPage(): string {
         <!-- Contenu CTA -->
         <div>
           <h2 class="text-xl font-black leading-tight text-slate-950">
-            Vous avez un projet<br class="hidden sm:block" />
-            numérique en préparation ?
+            Faisons le point sur votre situation
           </h2>
 
           <p class="mt-4 max-w-2xl  leading-relaxed text-slate-700 text-lg">
-            Parlons ensemble de votre projet et vérifions ensemble
-            s'il peut mobiliser des aides.
+            Parlons ensemble de votre projet et des aides mobilisables.
           </p>
 
           <div class="mt-6 space-y-1 text-base text-slate-800 text-right">
@@ -141,6 +139,6 @@ export function coverPage(): string {
       </div>
 
   `,
-    1,
+    pageNum,
   );
 }

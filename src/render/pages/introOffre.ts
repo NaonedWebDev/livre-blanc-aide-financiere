@@ -39,7 +39,7 @@ export function introOffre(data: IntroPage, pageNum: number): string {
   );
   const p2 = pageShell(
     `${standardHeader(data.title)}<main class="mt-8">${blocks} </main>`,
-    pageNum++,
+    ++pageNum,
   );
   return p1 + p2;
 }

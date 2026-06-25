@@ -24,17 +24,17 @@ export const nameColor: Record<string, string> = {
   Prêt: "orange",
   "Prêt / Garantie": "red",
   Subvention: "blue",
-  "Crédit d'impôt": "teal",
+  "Crédit d'impôt": "pink",
 };
 
 export const typeColor: Record<string, string> = {
   Accompagnement: "border-brand-teal text-brand-teal bg-teal-50",
+  "Crédit d'impôt": "border-brand-pink text-brand-pink bg-pink-50",
   Diagnostic: "border-brand-yellow text-yellow-600 bg-yellow-50",
   Europe: "border-brand-purple text-brand-purple bg-purple-50",
   Prêt: "border-brand-orange text-brand-orange bg-orange-50",
   "Prêt / Garantie": "border-brand-red text-brand-red bg-red-50",
   Subvention: "border-brand-blue text-brand-blue bg-blue-50",
-  "Crédit d'impôt": "border-brand-teal text-brand-teal bg-teal-50",
 };
 
 export const borderTypeColor: Record<string, string> = {
@@ -44,7 +44,7 @@ export const borderTypeColor: Record<string, string> = {
   Prêt: "border-l-brand-orange",
   "Prêt / Garantie": "border-l-brand-red",
   Subvention: "border-l-brand-blue",
-  "Crédit d'impôt": "border-l-brand-teal",
+  "Crédit d'impôt": "border-l-brand-pink",
 };
 
 export const textOfferColor: Record<Offer, string> = {

@@ -40,7 +40,9 @@ export const introPages: IntroPage[] = [
       "La lecture suit un chemin simple : comprendre les grandes familles d'aides, repérer les dispositifs adaptés à chaque étape du projet, puis consulter les fiches détaillées. L'objectif est de vous aider à passer d'une information dispersée à une vision claire, actionnable et exploitable avant tout engagement de dépenses.",
     ],
     quote:
-      "Il existe des aides, mais je ne sais pas lesquelles me concernent, ni comment les activer sans perdre de temps.",
+      '"Il existe des aides, mais je ne sais pas lesquelles me concernent, ni comment les activer sans perdre de temps."',
+    subQuote:
+      " C'est exactement pour répondre à cette question que je vous ai écrit ce guide. Prenez le temps de le parcourir.<br /> 15 minutes vous suffiront pour y voir plus clair.",
   },
   {
     title: "1. Introduction",
@@ -642,7 +644,7 @@ export type FicheGroup = {
 export const fichesByType: FicheGroup[] = [
   {
     type: "Accompagnement",
-    what: "Orientation, mise en réseau ou ingénierie de projet.",
+    what: "Un expert vous oriente, vous connecte aux bons interlocuteurs et vous aide à structurer votre projet.",
     fiches: [
       {
         title: "DIVA - Digital Innovation Value Accelerator (CCI)",
@@ -1076,7 +1078,7 @@ export const clientPage: ClientPage[] = [
     description:
       "Situation : l’entreprise utilise plusieurs outils non connectés, manque de visibilité sur ses données et ne sait pas par où commencer.",
     paragraphs: [
-      "Phase Clarifier : audit de situation, cartographie des outils, priorisation des chantiers,recherche d’aides.",
+      "Phase Clarifier : audit de situation, cartographie des outils, priorisation des chantiers, recherche d’aides.",
       "Aides à regarder : Pays de la Loire Conseil, France Num.",
       "Phase Déployer : choix et mise en place d’un CRM, ERP léger ou outil métier.",
       "Aides à regarder : PDLIN et Prêt Boost Transformation Numérique.",
@@ -1110,7 +1112,7 @@ export const clientPage: ClientPage[] = [
       "Situation : une jeune entreprise veut valider un service numérique ou une solution technologique avant commercialisation.",
     paragraphs: [
       "Phase Clarifier : étude de marché, positionnement, roadmap, cadrage MVP, faisabilité.",
-      "Aides à regarder : Bourse French Tech, Bourse French Tech Émergence, Diag Axes d’Innovation, PL2I.",
+      "Aides à regarder : Bourse French Tech, Bourse French Tech Émergence, Diag Axes d’Innovation, PL2I. Certains dispositifs ne sont pas couverts dans ce guide, se rapprocher d'un conseiller.",
       "Phase Déployer : prototype, premiers tests, structuration produit, documentation technique.",
       "Aides à regarder : CII, CIR, France 2030 selon niveau d’innovation.",
     ],
