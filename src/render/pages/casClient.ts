@@ -22,7 +22,7 @@ export function casClientPage(data: ClientPage[], pageNum: number): string {
   );
 
   const content = pageShell(
-    `${standardHeader("Exemples de parcours clients")}<main class="mt-8">${blocks.join("")}</main>`,
+    `${standardHeader("4 situations, 4 parcours")}<main class="mt-8">${blocks.join("")}</main>`,
     pageNum++,
   );
   return content;

@@ -143,7 +143,7 @@ export function offerIntroPage(data: IntroPage, pageNum: number): string {
           return `<div class="mt-3  ${className} border rounded ${offerIconColorDiv} p-3">
             ${
               b.icon
-                ? `<div class="flex items-center">${roundedSmallIcon(b.icon, "size-12", offerIconColorDiv, className)}<h2 class="h2-title ml-4  ${className}">${escapeHtmlWithBreaks(b.heading)}</h2></div>`
+                ? `<div class="flex items-center">${roundedSmallIcon(b.icon, "size-8", offerIconColorDiv, className, "size-12")}<h2 class="h2-title ml-4  ${className}">${escapeHtmlWithBreaks(b.heading)}</h2></div>`
                 : `<h2 class="h2-title">${escapeHtmlWithBreaks(b.heading)}</h2>`
             }
 

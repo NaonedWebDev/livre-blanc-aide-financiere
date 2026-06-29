@@ -6,7 +6,7 @@ const glossaire = {
   CCI: "Chambre de Commerce et d'Industrie. Organisme public qui accompagne les entreprises dans leurs démarches et leur développement.",
   CII: "Crédit d'Impôt Innovation. Dispositif fiscal permettant aux PME de récupérer une partie des dépenses liées à l'innovation (prototypes, maquettes…).",
   CRM: "Customer Relationship Management. Logiciel qui centralise les informations sur les clients et prospects pour améliorer le suivi commercial. Aussi appelé GRC en français.",
-  DRAC: "Direction Régionale des Affaires Culturelles. Service de l'État qui gère les politiques culturelles à l'échelle d'une région.",
+  // DRAC: "Direction Régionale des Affaires Culturelles. Service de l'État qui gère les politiques culturelles à l'échelle d'une région.",
   EPCI: "Établissement Public de Coopération Intercommunale. Structure regroupant plusieurs communes (communauté de communes, métropole…) pour gérer des services communs.",
   ERP: "Enterprise Resource Planning. Logiciel central qui connecte et gère l'ensemble des fonctions d'une entreprise : comptabilité, stocks, achats, production, RH… Aussi appelé PGI en français.",
   ETI: "Entreprise de Taille Intermédiaire. Entreprise de 250 à 4 999 salariés avec un chiffre d'affaires inférieur à 1,5 milliard d'euros.",
@@ -26,7 +26,7 @@ export function glossairePage(pageNum: number): string {
   const glossaireEntries = Object.entries(glossaire);
   return pageShell(
     `
-    ${standardHeader("1. Glossaire")}
+    ${standardHeader("Les mots clés à connaître")}
     <table class=" w-full overflow-hidden rounded-2xl border border-slate-200 text-sm text-left">
       <thead class="bg-navy text-white"><tr><th class="p-2 text-left">Terme</th><th class="p-2 text-left">Définition</th></tr></thead>  
        <tbody>

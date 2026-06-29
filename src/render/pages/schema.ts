@@ -9,7 +9,7 @@ export function SchemaPage(pageNum: number): string {
   const paragraph2 = `
 <p  class="mt-5 text-[15.5px] leading-6 text-slate-800">Les fiches qui suivent détaillent chaque aide disponible à chaque étape. Pour chacune, vous trouverez les conditions d'éligibilité, les dépenses couvertes, les montants possibles et les démarches à suivre. L'objectif est simple : que vous arriviez à votre premier rendez-vous avec un financeur ou un prestataire avec une vision claire de ce que vous pouvez mobiliser et dans quel ordre.</p>`;
   const content = pageShell(
-    `${standardHeader("Parcours d'un projet numérique finançable")}<main class="mt-8">${paragraph1}${blocks}${paragraph2}</main>`,
+    `${standardHeader("Le bon ordre pour mobiliser les aides")}<main class="mt-8">${paragraph1}${blocks}${paragraph2}</main>`,
     pageNum++,
   );
   return content;

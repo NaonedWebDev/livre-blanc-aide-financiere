@@ -87,19 +87,20 @@ export function pageFooter(pageNumber: number): string {
     <footer class="page-footer">
       <span>${escapeHtml(meta.footer)}</span>
       <span>Page ${pageNumber}</span>
+      <span>contact@naoned-web.fr</span>
     </footer>
   `;
 }
 
 export function pageShell(
   content: string,
-  pageNumber: number,
+  pageNumber?: number,
   extraClass = "",
 ): string {
   return `
     <section class="pdf-page ${extraClass}">
       ${content}
-      ${pageFooter(pageNumber)}
+      ${pageNumber ? pageFooter(pageNumber) : ""}
     </section>
   `;
 }
